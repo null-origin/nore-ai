@@ -1,0 +1,29 @@
+{
+  "id": "weekly-2026-W49",
+  "week_start": "2026-11-30",
+  "week_end": "2026-12-06",
+  "days": [
+    "2026-11-30"
+  ],
+  "fieldstates": [
+    "fieldstate-2026-11-30"
+  ],
+  "event_count": 1,
+  "channels": {
+    "macro-economy": 1
+  },
+  "vectors": {
+    "expansion": 1,
+    "compression": 1,
+    "divergence": 1
+  },
+  "status": "partial",
+  "summary": {
+    "notes": "Auto-generated weekly register; aggregates FieldState counts only.",
+    "dominant_themes": [
+      "expansion",
+      "compression",
+      "divergence"
+    ]
+  }
+}
