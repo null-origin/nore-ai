@@ -6,48 +6,52 @@
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-04"
   ],
   "fieldstates": [
     "fieldstate-2026-11-30",
     "fieldstate-2026-12-01",
     "fieldstate-2026-12-02",
-    "fieldstate-2026-12-03"
+    "fieldstate-2026-12-03",
+    "fieldstate-2026-12-04"
   ],
-  "event_count": 15,
+  "event_count": 24,
   "channels": {
-    "macro-economy": 3,
-    "governance": 7,
-    "corporate": 3,
-    "financial infrastructure": 2
+    "macro-economy": 5,
+    "governance": 11,
+    "corporate": 4,
+    "financial infrastructure": 3,
+    "global tech": 1
   },
   "vectors": {
-    "expansion": 5,
-    "compression": 4,
-    "divergence": 5,
-    "exposure": 5,
-    "authority-split": 1,
-    "contest": 5,
-    "withdrawal": 2,
+    "expansion": 8,
+    "compression": 6,
+    "divergence": 7,
+    "exposure": 8,
+    "authority-split": 2,
+    "contest": 6,
+    "withdrawal": 4,
     "continuity": 2,
-    "redistribution": 1,
+    "redistribution": 2,
     "escalation": 2,
-    "data-vacuum": 3,
-    "concentration": 3,
+    "data-vacuum": 5,
+    "concentration": 5,
     "return": 1,
-    "containment": 1,
-    "alignment": 1,
-    "contraction": 2,
+    "containment": 5,
+    "alignment": 2,
+    "contraction": 4,
     "bridge": 1,
-    "contingency": 1
+    "contingency": 1,
+    "resolution": 1
   },
   "status": "partial",
   "summary": {
     "notes": "Auto-generated weekly register; aggregates FieldState counts only.",
     "dominant_themes": [
       "expansion",
-      "divergence",
-      "exposure"
+      "exposure",
+      "divergence"
     ]
   }
 }
