@@ -1,0 +1,38 @@
+{
+  "id": "weekly-2026-W50",
+  "week_start": "2026-12-07",
+  "week_end": "2026-12-13",
+  "days": [
+    "2026-12-07"
+  ],
+  "fieldstates": [
+    "fieldstate-2026-12-07"
+  ],
+  "event_count": 5,
+  "channels": {
+    "financial infrastructure": 1,
+    "corporate": 3,
+    "governance": 1
+  },
+  "vectors": {
+    "divergence": 4,
+    "exposure": 3,
+    "contraction": 1,
+    "expansion": 1,
+    "convergence": 1,
+    "bridge": 1,
+    "withdrawal": 1,
+    "contest": 1,
+    "containment": 1,
+    "data-vacuum": 1
+  },
+  "status": "partial",
+  "summary": {
+    "notes": "Auto-generated weekly register; aggregates FieldState counts only.",
+    "dominant_themes": [
+      "divergence",
+      "exposure",
+      "contraction"
+    ]
+  }
+}

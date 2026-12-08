@@ -1,0 +1,43 @@
+{
+  "id": "fieldstate-2026-12-07",
+  "date": "2026-12-07",
+  "event_ids": [
+    "s-2026-12-07-01",
+    "s-2026-12-07-02",
+    "s-2026-12-07-03",
+    "s-2026-12-07-04",
+    "s-2026-12-07-05"
+  ],
+  "event_count": 5,
+  "channels": {
+    "financial infrastructure": 1,
+    "corporate": 3,
+    "governance": 1
+  },
+  "sources": {
+    "cnbc": 5
+  },
+  "vectors": {
+    "divergence": 4,
+    "exposure": 3,
+    "contraction": 1,
+    "expansion": 1,
+    "convergence": 1,
+    "bridge": 1,
+    "withdrawal": 1,
+    "contest": 1,
+    "containment": 1,
+    "data-vacuum": 1
+  },
+  "time_start": "2026-12-07T09:45:00-05:00",
+  "time_end": "2026-12-07T19:00:00-05:00",
+  "summary": {
+    "continuity": "active",
+    "dominant_themes": [
+      "divergence",
+      "exposure",
+      "contraction"
+    ],
+    "notes": "Auto-generated FieldState summary; frequency-based only."
+  }
+}
