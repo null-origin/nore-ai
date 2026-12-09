@@ -1,0 +1,35 @@
+{
+  "id": "fieldstate-2026-12-08",
+  "date": "2026-12-08",
+  "event_ids": [
+    "s-2026-12-08-01",
+    "s-2026-12-08-02"
+  ],
+  "event_count": 2,
+  "channels": {
+    "macro-economy": 1,
+    "governance": 1
+  },
+  "sources": {
+    "cnbc": 2
+  },
+  "vectors": {
+    "divergence": 1,
+    "expansion": 1,
+    "continuity": 1,
+    "exposure": 1,
+    "containment": 1,
+    "bridge": 1
+  },
+  "time_start": "2026-12-08T09:30:00-05:00",
+  "time_end": "2026-12-08T16:00:00-05:00",
+  "summary": {
+    "continuity": "active",
+    "dominant_themes": [
+      "divergence",
+      "expansion",
+      "continuity"
+    ],
+    "notes": "Auto-generated FieldState summary; frequency-based only."
+  }
+}
