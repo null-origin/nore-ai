@@ -1,0 +1,46 @@
+{
+  "id": "fieldstate-2026-12-09",
+  "date": "2026-12-09",
+  "event_ids": [
+    "s-2026-12-09-01",
+    "s-2026-12-09-02",
+    "s-2026-12-09-03",
+    "s-2026-12-09-04",
+    "s-2026-12-09-05",
+    "s-2026-12-09-06"
+  ],
+  "event_count": 6,
+  "channels": {
+    "governance": 3,
+    "macro-economy": 1,
+    "corporate": 2
+  },
+  "sources": {
+    "cnbc": 6
+  },
+  "vectors": {
+    "contest": 2,
+    "escalation": 1,
+    "exposure": 3,
+    "contraction": 1,
+    "compression": 2,
+    "divergence": 2,
+    "alignment": 2,
+    "continuity": 1,
+    "expansion": 1,
+    "concentration": 1,
+    "containment": 1,
+    "data-vacuum": 1
+  },
+  "time_start": "2026-12-09T09:30:00-05:00",
+  "time_end": "2026-12-09T20:00:00-05:00",
+  "summary": {
+    "continuity": "active",
+    "dominant_themes": [
+      "exposure",
+      "contest",
+      "compression"
+    ],
+    "notes": "Auto-generated FieldState summary; frequency-based only."
+  }
+}
