@@ -5,35 +5,37 @@
   "days": [
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10"
   ],
   "fieldstates": [
     "fieldstate-2026-12-07",
     "fieldstate-2026-12-08",
-    "fieldstate-2026-12-09"
+    "fieldstate-2026-12-09",
+    "fieldstate-2026-12-10"
   ],
-  "event_count": 13,
+  "event_count": 17,
   "channels": {
     "financial infrastructure": 1,
     "corporate": 5,
-    "governance": 5,
-    "macro-economy": 2
+    "governance": 8,
+    "macro-economy": 3
   },
   "vectors": {
-    "divergence": 7,
-    "exposure": 7,
-    "contraction": 2,
+    "divergence": 9,
+    "exposure": 8,
+    "contraction": 3,
     "expansion": 3,
     "convergence": 1,
     "bridge": 2,
-    "withdrawal": 1,
-    "contest": 3,
-    "containment": 3,
-    "data-vacuum": 2,
-    "continuity": 2,
+    "withdrawal": 2,
+    "contest": 5,
+    "containment": 5,
+    "data-vacuum": 3,
+    "continuity": 3,
     "escalation": 1,
     "compression": 2,
-    "alignment": 2,
+    "alignment": 3,
     "concentration": 1
   },
   "status": "partial",
@@ -42,7 +44,7 @@
     "dominant_themes": [
       "divergence",
       "exposure",
-      "expansion"
+      "contest"
     ]
   }
 }
