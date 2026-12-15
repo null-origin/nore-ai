@@ -1,0 +1,38 @@
+{
+  "id": "fieldstate-2026-12-14",
+  "date": "2026-12-14",
+  "event_ids": [
+    "s-2026-12-14-01",
+    "s-2026-12-14-02",
+    "s-2026-12-14-03"
+  ],
+  "event_count": 3,
+  "channels": {
+    "governance": 1,
+    "financial infrastructure": 1,
+    "corporate": 1
+  },
+  "sources": {
+    "cnbc": 3
+  },
+  "vectors": {
+    "contest": 1,
+    "containment": 2,
+    "contingency": 1,
+    "return": 1,
+    "contraction": 2,
+    "expansion": 1,
+    "divergence": 1
+  },
+  "time_start": "2026-12-14T09:45:00-05:00",
+  "time_end": "2026-12-14T19:30:00-05:00",
+  "summary": {
+    "continuity": "active",
+    "dominant_themes": [
+      "containment",
+      "contraction",
+      "contest"
+    ],
+    "notes": "Auto-generated FieldState summary; frequency-based only."
+  }
+}
