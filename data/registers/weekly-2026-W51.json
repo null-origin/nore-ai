@@ -3,33 +3,36 @@
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
   "days": [
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
   ],
   "fieldstates": [
-    "fieldstate-2026-12-14"
+    "fieldstate-2026-12-14",
+    "fieldstate-2026-12-15"
   ],
-  "event_count": 3,
+  "event_count": 4,
   "channels": {
     "governance": 1,
     "financial infrastructure": 1,
-    "corporate": 1
+    "corporate": 1,
+    "macro-economy": 1
   },
   "vectors": {
     "contest": 1,
     "containment": 2,
     "contingency": 1,
     "return": 1,
-    "contraction": 2,
-    "expansion": 1,
-    "divergence": 1
+    "contraction": 3,
+    "expansion": 2,
+    "divergence": 2
   },
   "status": "partial",
   "summary": {
     "notes": "Auto-generated weekly register; aggregates FieldState counts only.",
     "dominant_themes": [
-      "containment",
       "contraction",
-      "contest"
+      "containment",
+      "expansion"
     ]
   }
 }
