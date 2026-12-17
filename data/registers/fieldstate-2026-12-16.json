@@ -1,0 +1,45 @@
+{
+  "id": "fieldstate-2026-12-16",
+  "date": "2026-12-16",
+  "event_ids": [
+    "s-2026-12-16-01",
+    "s-2026-12-16-02",
+    "s-2026-12-16-03",
+    "s-2026-12-16-04",
+    "s-2026-12-16-05"
+  ],
+  "event_count": 5,
+  "channels": {
+    "macro-economy": 1,
+    "governance": 2,
+    "global tech": 1,
+    "financial infrastructure": 1
+  },
+  "sources": {
+    "cnbc": 5
+  },
+  "vectors": {
+    "divergence": 1,
+    "expansion": 2,
+    "contraction": 1,
+    "exposure": 2,
+    "contest": 2,
+    "data-vacuum": 2,
+    "bridge": 1,
+    "compression": 1,
+    "contingency": 1,
+    "containment": 1,
+    "return": 1
+  },
+  "time_start": "2026-12-16T09:45:00-05:00",
+  "time_end": "2026-12-16T16:45:00-05:00",
+  "summary": {
+    "continuity": "active",
+    "dominant_themes": [
+      "expansion",
+      "exposure",
+      "contest"
+    ],
+    "notes": "Auto-generated FieldState summary; frequency-based only."
+  }
+}
