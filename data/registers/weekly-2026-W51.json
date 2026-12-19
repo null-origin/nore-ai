@@ -6,25 +6,27 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
   ],
   "fieldstates": [
     "fieldstate-2026-12-14",
     "fieldstate-2026-12-15",
     "fieldstate-2026-12-16",
-    "fieldstate-2026-12-17"
+    "fieldstate-2026-12-17",
+    "fieldstate-2026-12-18"
   ],
-  "event_count": 19,
+  "event_count": 20,
   "channels": {
     "governance": 9,
     "financial infrastructure": 2,
     "corporate": 4,
-    "macro-economy": 3,
+    "macro-economy": 4,
     "global tech": 1
   },
   "vectors": {
     "contest": 8,
-    "containment": 7,
+    "containment": 8,
     "contingency": 6,
     "return": 2,
     "contraction": 5,
@@ -33,9 +35,9 @@
     "exposure": 3,
     "data-vacuum": 3,
     "bridge": 1,
-    "compression": 4,
+    "compression": 5,
     "escalation": 2,
-    "alignment": 2,
+    "alignment": 3,
     "authority-split": 1,
     "inversion": 1,
     "concentration": 2
