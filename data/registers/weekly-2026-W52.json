@@ -3,27 +3,35 @@
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "days": [
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
   ],
   "fieldstates": [
-    "fieldstate-2026-12-21"
+    "fieldstate-2026-12-21",
+    "fieldstate-2026-12-22"
   ],
-  "event_count": 1,
+  "event_count": 3,
   "channels": {
-    "governance": 1
+    "governance": 1,
+    "financial infrastructure": 1,
+    "global transportation": 1
   },
   "vectors": {
     "containment": 1,
-    "alignment": 1,
-    "contingency": 1
+    "alignment": 2,
+    "contingency": 2,
+    "divergence": 1,
+    "exposure": 1,
+    "continuity": 1,
+    "expansion": 1
   },
   "status": "partial",
   "summary": {
     "notes": "Auto-generated weekly register; aggregates FieldState counts only.",
     "dominant_themes": [
-      "containment",
       "alignment",
-      "contingency"
+      "contingency",
+      "containment"
     ]
   }
 }
