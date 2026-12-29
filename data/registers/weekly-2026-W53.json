@@ -1,0 +1,29 @@
+{
+  "id": "weekly-2026-W53",
+  "week_start": "2026-12-28",
+  "week_end": "2027-01-03",
+  "days": [
+    "2026-12-28"
+  ],
+  "fieldstates": [
+    "fieldstate-2026-12-28"
+  ],
+  "event_count": 2,
+  "channels": {
+    "governance": 2
+  },
+  "vectors": {
+    "escalation": 2,
+    "contest": 2,
+    "authority-split": 2
+  },
+  "status": "partial",
+  "summary": {
+    "notes": "Auto-generated weekly register; aggregates FieldState counts only.",
+    "dominant_themes": [
+      "escalation",
+      "contest",
+      "authority-split"
+    ]
+  }
+}

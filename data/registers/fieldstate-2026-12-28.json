@@ -1,0 +1,31 @@
+{
+  "id": "fieldstate-2026-12-28",
+  "date": "2026-12-28",
+  "event_ids": [
+    "s-2026-12-28-01",
+    "s-2026-12-28-02"
+  ],
+  "event_count": 2,
+  "channels": {
+    "governance": 2
+  },
+  "sources": {
+    "cnbc": 2
+  },
+  "vectors": {
+    "escalation": 2,
+    "contest": 2,
+    "authority-split": 2
+  },
+  "time_start": "2026-12-28T13:30:00-05:00",
+  "time_end": "2026-12-28T18:00:00-05:00",
+  "summary": {
+    "continuity": "active",
+    "dominant_themes": [
+      "escalation",
+      "contest",
+      "authority-split"
+    ],
+    "notes": "Auto-generated FieldState summary; frequency-based only."
+  }
+}
