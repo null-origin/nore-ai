@@ -3,19 +3,25 @@
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
   "days": [
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-30"
   ],
   "fieldstates": [
-    "fieldstate-2026-12-28"
+    "fieldstate-2026-12-28",
+    "fieldstate-2026-12-30"
   ],
-  "event_count": 2,
+  "event_count": 3,
   "channels": {
-    "governance": 2
+    "governance": 2,
+    "macro-economy": 1
   },
   "vectors": {
     "escalation": 2,
     "contest": 2,
-    "authority-split": 2
+    "authority-split": 2,
+    "containment": 1,
+    "divergence": 1,
+    "compression": 1
   },
   "status": "partial",
   "summary": {
