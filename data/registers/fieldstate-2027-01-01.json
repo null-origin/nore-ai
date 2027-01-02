@@ -1,0 +1,30 @@
+{
+  "id": "fieldstate-2027-01-01",
+  "date": "2027-01-01",
+  "event_ids": [
+    "s-2027-01-01-01"
+  ],
+  "event_count": 1,
+  "channels": {
+    "governance": 1
+  },
+  "sources": {
+    "cnbc": 1
+  },
+  "vectors": {
+    "escalation": 1,
+    "contest": 1,
+    "authority-split": 1
+  },
+  "time_start": "2027-01-01T21:45:00-05:00",
+  "time_end": "2027-01-01T21:45:00-05:00",
+  "summary": {
+    "continuity": "active",
+    "dominant_themes": [
+      "escalation",
+      "contest",
+      "authority-split"
+    ],
+    "notes": "Auto-generated FieldState summary; frequency-based only."
+  }
+}
